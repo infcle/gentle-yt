@@ -1,0 +1,26 @@
+{
+  "name": "gentle-yt",
+  "version": "0.1.0",
+  "description": "Control Pear Desktop (YouTube Music) from Gentle Shell / Pi through its api-server plugin.",
+  "type": "module",
+  "main": "src/extension.ts",
+  "keywords": [
+    "pi-extension",
+    "gentle-shell-extension",
+    "youtube-music",
+    "pear-desktop"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc --noEmit"
+  },
+  "pi": {
+    "extensions": [
+      "src/extension.ts"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.3"
+  }
+}
